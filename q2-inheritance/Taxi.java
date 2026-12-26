@@ -1,6 +1,6 @@
 // Name: Zelda Dzifa Sefordzi
 // Student ID: 22485015
-// Question 1
+// Question 2
 
 public class Taxi extends Vehicle {
     private boolean airConditioned;

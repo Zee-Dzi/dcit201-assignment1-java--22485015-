@@ -1,6 +1,6 @@
 // Name: Zelda Dzifa Sefordzi
 // Student ID: 22485015
-// Question 1
+// Question 2
 
 public class Vehicle {
     public static final double RATE_PER_KM = 1.50;
